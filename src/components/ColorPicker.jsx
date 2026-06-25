@@ -1,0 +1,26 @@
+import react,{ useState } from "react"
+
+const ColorPicker = () => {
+    const [color,setColor] = useState('Red')
+  return (
+    <>
+    <h1 className="text-center bg-warning text-white p-3 rounded">Color Picker</h1>
+    <div className="container">
+    <div>Color Picker</div>
+    <div className="colorChange text-center"
+    style={{height:"50px",width:"200px",
+        border:"1px solid black",
+        backgroundColor:color
+    }}
+    >
+        {color}
+    </div>
+    <button onClick={()=>setColor("Red")}>Red</button>
+    <button onClick={()=>setColor("Yellow")}>Yellow</button>
+    <button onClick={()=>setColor("Green")}>Green</button>
+    <button onClick={()=>setColor("Blue")}>Blue</button>
+    </div></>
+  )
+}
+
+export default ColorPicker
